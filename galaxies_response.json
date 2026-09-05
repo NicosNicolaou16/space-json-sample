@@ -68,8 +68,8 @@
     "planets": [
       {
         "id": 4,
-        "name": "AX-1",
-        "moons": 3,
+        "name": "Andromeda hypothetical planet",
+        "moons": 0,
         "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
       }
     ],
@@ -104,13 +104,7 @@
     "planets": [
       {
         "id": 5,
-        "name": "TA-1",
-        "moons": 1,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
-      },
-      {
-        "id": 6,
-        "name": "TA-2",
+        "name": "Triangulum hypothetical planet",
         "moons": 0,
         "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
       }
@@ -145,9 +139,9 @@
     },
     "planets": [
       {
-        "id": 7,
-        "name": "WB-1",
-        "moons": 4,
+        "id": 6,
+        "name": "M51-ULS-1b",
+        "moons": 0,
         "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
       }
     ],
@@ -181,15 +175,9 @@
     },
     "planets": [
       {
-        "id": 8,
-        "name": "SC-1",
-        "moons": 2,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
-      },
-      {
-        "id": 9,
-        "name": "SC-2",
-        "moons": 5,
+        "id": 7,
+        "name": "Sombrero hypothetical planet",
+        "moons": 0,
         "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
       }
     ],
