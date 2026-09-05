@@ -3,99 +3,99 @@
     "id": 1,
     "name": "Milky Way",
     "type": "Barred Spiral",
-    "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/milkyway.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Milky_Way_Galaxy.jpg",
     "black_hole": {
       "id": 1,
       "name": "Sagittarius A*",
       "mass_solar": 4297000,
-      "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/sagittarius_a.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Black_hole_NASA.jpg"
     },
     "planets": [
-      { "id": 1, "name": "Earth", "moons": 1, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/earth.jpg" },
-      { "id": 2, "name": "Mars", "moons": 2, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/mars.jpg" },
-      { "id": 3, "name": "Proxima Centauri b", "moons": 0, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/proxima_b.jpg" }
+      { "id": 1, "name": "Earth", "moons": 1, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/The_Earth_seen_from_Apollo_17.jpg" },
+      { "id": 2, "name": "Mars", "moons": 2, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Mars_Viking.jpg" },
+      { "id": 3, "name": "Proxima Centauri b", "moons": 0, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Upsilon_Andromedae_b.jpg" }
     ],
     "missions": [
-      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/voyager1.jpg" },
-      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/jwst.jpg" }
+      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Voyager_spacecraft.jpg" },
+      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg" }
     ]
   },
   {
     "id": 2,
     "name": "Andromeda",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/andromeda.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg",
     "black_hole": {
       "id": 2,
       "name": "Andromeda Central Black Hole (P2)",
       "mass_solar": 140000000,
-      "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/andromeda.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg"
     },
     "planets": [
-      { "id": 4, "name": "AX-1", "moons": 3, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" }
+      { "id": 4, "name": "AX-1", "moons": 3, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" }
     ],
     "missions": [
-      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/jwst.jpg" },
-      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/hubble.jpg" }
+      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg" },
+      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg" }
     ]
   },
   {
     "id": 3,
     "name": "Triangulum",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/triangulum.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg",
     "black_hole": {
       "id": 3,
       "name": "Triangulum Core",
       "mass_solar": 50000,
-      "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/triangulum.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg"
     },
     "planets": [
-      { "id": 5, "name": "TA-1", "moons": 1, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" },
-      { "id": 6, "name": "TA-2", "moons": 0, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" }
+      { "id": 5, "name": "TA-1", "moons": 1, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" },
+      { "id": 6, "name": "TA-2", "moons": 0, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" }
     ],
     "missions": [
-      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/voyager1.jpg" },
-      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/hubble.jpg" }
+      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Voyager_spacecraft.jpg" },
+      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg" }
     ]
   },
   {
     "id": 4,
     "name": "Whirlpool",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/whirlpool.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg",
     "black_hole": {
       "id": 4,
       "name": "Whirlpool Core",
       "mass_solar": 1000000,
-      "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/whirlpool.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg"
     },
     "planets": [
-      { "id": 7, "name": "WB-1", "moons": 4, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" }
+      { "id": 7, "name": "WB-1", "moons": 4, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" }
     ],
     "missions": [
-      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/jwst.jpg" },
-      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/hubble.jpg" }
+      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg" },
+      { "id": 3, "name": "Hubble Space Telescope", "agency": "NASA/ESA", "launch_year": 1990, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg" }
     ]
   },
   {
     "id": 5,
     "name": "Sombrero",
     "type": "Lenticular",
-    "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/sombrero.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg",
     "black_hole": {
       "id": 5,
       "name": "Sombrero Core",
       "mass_solar": 1000000000,
-      "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/sombrero.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg"
     },
     "planets": [
-      { "id": 8, "name": "SC-1", "moons": 2, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" },
-      { "id": 9, "name": "SC-2", "moons": 5, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/exoplanet_generic.jpg" }
+      { "id": 8, "name": "SC-1", "moons": 2, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" },
+      { "id": 9, "name": "SC-2", "moons": 5, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg" }
     ],
     "missions": [
-      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/voyager1.jpg" },
-      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/nicosnicolaou16/Space_JSON_Sample/main/images/jwst.jpg" }
+      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Voyager_spacecraft.jpg" },
+      { "id": 2, "name": "James Webb Space Telescope", "agency": "NASA/ESA/CSA", "launch_year": 2021, "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg" }
     ]
   }
 ]
