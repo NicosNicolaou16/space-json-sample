@@ -161,9 +161,12 @@ Astronomical facts used (for provenance):
 - **James Webb Space Telescope** (NASA/ESA/CSA, 2021) — [NASA](https://science.nasa.gov/mission/webb/)
 - **Hubble Space Telescope** (NASA/ESA, 1990) — [NASA](https://science.nasa.gov/mission/hubble/)
 
-> ⚠️ Planet/star-system names (AX-1, TA-1, SC-1, etc.) and moon counts are
-> **fictional placeholders** for demoing relationships. Galaxy, black-hole, and
-> mission facts are real.
+> ⚠️ Planet names (AX-1, TA-1, SC-1, etc.) and moon counts are **fictional
+> placeholders** for demoing relationships. Galaxy, black-hole, and mission facts
+> are real, and **mission↔galaxy links are realistic**: Voyager 1 appears only for
+> the Milky Way (it's a Solar System / interstellar probe, not an external-galaxy
+> observatory), while Hubble and JWST are linked to galaxies they have actually
+> imaged.
 
 ---
 
