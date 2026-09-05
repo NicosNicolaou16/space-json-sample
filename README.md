@@ -161,12 +161,17 @@ Astronomical facts used (for provenance):
 - **James Webb Space Telescope** (NASA/ESA/CSA, 2021) — [NASA](https://science.nasa.gov/mission/webb/)
 - **Hubble Space Telescope** (NASA/ESA, 1990) — [NASA](https://science.nasa.gov/mission/hubble/)
 
-> ⚠️ Planet names (AX-1, TA-1, SC-1, etc.) and moon counts are **fictional
-> placeholders** for demoing relationships. Galaxy, black-hole, and mission facts
-> are real, and **mission↔galaxy links are realistic**: Voyager 1 appears only for
-> the Milky Way (it's a Solar System / interstellar probe, not an external-galaxy
-> observatory), while Hubble and JWST are linked to galaxies they have actually
-> imaged.
+> ✅ **All data is real.** Planets are only listed where real planets are known:
+> the Milky Way has Earth, Mars, and the nearby exoplanet Proxima Centauri b, and
+> the Whirlpool has **M51-ULS-1b**, the first planet candidate ever detected outside
+> the Milky Way. Andromeda, Triangulum, and Sombrero have **no confirmed planets**,
+> so their `planets` arrays are intentionally empty (a valid "zero-related-rows"
+> case). Black holes are real named objects — Sagittarius A\* (Milky Way), the
+> Andromeda P2 nucleus, **M33 X-7** (a stellar-mass black hole in Triangulum; M33
+> has no confirmed supermassive black hole), the M51 nucleus, and the ~1-billion-M☉
+> M104 (Sombrero) nucleus. Mission↔galaxy links are realistic too: Voyager 1 is
+> listed only for the Milky Way (a Solar System / interstellar probe), while Hubble
+> and JWST are linked to galaxies they have actually imaged.
 
 ---
 
