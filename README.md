@@ -16,15 +16,15 @@ iOS, web, or anything else that needs realistic JSON with nested relationships.
 **Base URL**
 
 ```
-https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/
+https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/
 ```
 
 **Endpoints**
 
 | Resource | URL |
 |----------|-----|
-| Galaxies dataset | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json` |
-| An image | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/<filename>.jpg` |
+| Galaxies dataset | `https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json` |
+| An image | `https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/<filename>.jpg` |
 
 > ℹ️ Keep this repo **public** so any sample project can fetch it without a token.
 > Use the **raw** URL (`raw.githubusercontent.com/...`), never the `blob` page URL.
@@ -79,7 +79,7 @@ The top level is a **JSON array**, so consumers deserialize it as a list
 
 ```kotlin
 interface SpaceApiService {
-    @GET("NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json")
+    @GET("NicosNicolaou16/space-json-sample/main/galaxies_response.json")
     suspend fun getGalaxies(): List<GalaxyDto>
 }
 
@@ -95,7 +95,7 @@ val galaxies = retrofit.create(SpaceApiService::class.java).getGalaxies()
 
 ```js
 const res = await fetch(
-  "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json"
+  "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json"
 );
 const galaxies = await res.json();
 ```
@@ -103,7 +103,7 @@ const galaxies = await res.json();
 ### cURL
 
 ```bash
-curl https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json
+curl https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json
 ```
 
 > ⏱️ `raw.githubusercontent.com` is CDN-cached (~5 min). During development,

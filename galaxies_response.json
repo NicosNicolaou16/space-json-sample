@@ -3,31 +3,31 @@
     "id": 1,
     "name": "Milky Way",
     "type": "Barred Spiral",
-    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Milky_Way_Galaxy.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Milky_Way_Galaxy.jpg",
     "black_hole": {
       "id": 1,
       "name": "Sagittarius A*",
       "mass_solar": 4297000,
-      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Black_hole_NASA.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Black_hole_NASA.jpg"
     },
     "planets": [
       {
         "id": 1,
         "name": "Earth",
         "moons": 1,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/The_Earth_seen_from_Apollo_17.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/The_Earth_seen_from_Apollo_17.jpg"
       },
       {
         "id": 2,
         "name": "Mars",
         "moons": 2,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Mars_Viking.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Mars_Viking.jpg"
       },
       {
         "id": 3,
         "name": "Proxima Centauri b",
         "moons": 0,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Upsilon_Andromedae_b.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Upsilon_Andromedae_b.jpg"
       }
     ],
     "missions": [
@@ -36,21 +36,21 @@
         "name": "Voyager 1",
         "agency": "NASA",
         "launch_year": 1977,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Voyager_spacecraft.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Voyager_spacecraft.jpg"
       },
       {
         "id": 3,
         "name": "Hubble Space Telescope",
         "agency": "NASA/ESA",
         "launch_year": 1990,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/HST_SM4.jpg"
       },
       {
         "id": 2,
         "name": "James Webb Space Telescope",
         "agency": "NASA/ESA/CSA",
         "launch_year": 2021,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/JWST_spacecraft_model.jpg"
       }
     ]
   },
@@ -58,12 +58,12 @@
     "id": 2,
     "name": "Andromeda",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Andromeda_Galaxy.jpg",
     "black_hole": {
       "id": 2,
       "name": "Andromeda SMBH (P2 nucleus)",
       "mass_solar": 140000000,
-      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Andromeda_Galaxy.jpg"
     },
     "planets": [],
     "missions": [
@@ -72,14 +72,14 @@
         "name": "Hubble Space Telescope",
         "agency": "NASA/ESA",
         "launch_year": 1990,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/HST_SM4.jpg"
       },
       {
         "id": 2,
         "name": "James Webb Space Telescope",
         "agency": "NASA/ESA/CSA",
         "launch_year": 2021,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/JWST_spacecraft_model.jpg"
       }
     ]
   },
@@ -87,12 +87,12 @@
     "id": 3,
     "name": "Triangulum",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/M33.jpg",
     "black_hole": {
       "id": 3,
       "name": "M33 X-7",
       "mass_solar": 16,
-      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/M33.jpg"
     },
     "planets": [],
     "missions": [
@@ -101,14 +101,14 @@
         "name": "Hubble Space Telescope",
         "agency": "NASA/ESA",
         "launch_year": 1990,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/HST_SM4.jpg"
       },
       {
         "id": 2,
         "name": "James Webb Space Telescope",
         "agency": "NASA/ESA/CSA",
         "launch_year": 2021,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/JWST_spacecraft_model.jpg"
       }
     ]
   },
@@ -116,19 +116,19 @@
     "id": 4,
     "name": "Whirlpool",
     "type": "Spiral",
-    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Messier51_sRGB.jpg",
     "black_hole": {
       "id": 4,
       "name": "M51 SMBH (NGC 5194 nucleus)",
       "mass_solar": 1000000,
-      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Messier51_sRGB.jpg"
     },
     "planets": [
       {
         "id": 4,
         "name": "M51-ULS-1b",
         "moons": 0,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/Kepler-452b_artist_concept.jpg"
       }
     ],
     "missions": [
@@ -137,14 +137,14 @@
         "name": "Hubble Space Telescope",
         "agency": "NASA/ESA",
         "launch_year": 1990,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/HST_SM4.jpg"
       },
       {
         "id": 2,
         "name": "James Webb Space Telescope",
         "agency": "NASA/ESA/CSA",
         "launch_year": 2021,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/JWST_spacecraft_model.jpg"
       }
     ]
   },
@@ -152,12 +152,12 @@
     "id": 5,
     "name": "Sombrero",
     "type": "Lenticular",
-    "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg",
+    "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/M104_Sombrero_Galaxy.jpg",
     "black_hole": {
       "id": 5,
       "name": "M104 SMBH (Sombrero nucleus)",
       "mass_solar": 1000000000,
-      "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg"
+      "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/M104_Sombrero_Galaxy.jpg"
     },
     "planets": [],
     "missions": [
@@ -166,14 +166,14 @@
         "name": "Hubble Space Telescope",
         "agency": "NASA/ESA",
         "launch_year": 1990,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/HST_SM4.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/HST_SM4.jpg"
       },
       {
         "id": 2,
         "name": "James Webb Space Telescope",
         "agency": "NASA/ESA/CSA",
         "launch_year": 2021,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/JWST_spacecraft_model.jpg"
+        "image": "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/JWST_spacecraft_model.jpg"
       }
     ]
   }
