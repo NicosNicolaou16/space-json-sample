@@ -61,18 +61,11 @@
     "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg",
     "black_hole": {
       "id": 2,
-      "name": "Andromeda Central Black Hole (P2)",
+      "name": "Andromeda SMBH (P2 nucleus)",
       "mass_solar": 140000000,
       "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Andromeda_Galaxy.jpg"
     },
-    "planets": [
-      {
-        "id": 4,
-        "name": "Andromeda hypothetical planet",
-        "moons": 0,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
-      }
-    ],
+    "planets": [],
     "missions": [
       {
         "id": 3,
@@ -97,18 +90,11 @@
     "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg",
     "black_hole": {
       "id": 3,
-      "name": "Triangulum Core",
-      "mass_solar": 50000,
+      "name": "M33 X-7",
+      "mass_solar": 16,
       "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M33.jpg"
     },
-    "planets": [
-      {
-        "id": 5,
-        "name": "Triangulum hypothetical planet",
-        "moons": 0,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
-      }
-    ],
+    "planets": [],
     "missions": [
       {
         "id": 3,
@@ -133,13 +119,13 @@
     "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg",
     "black_hole": {
       "id": 4,
-      "name": "Whirlpool Core",
+      "name": "M51 SMBH (NGC 5194 nucleus)",
       "mass_solar": 1000000,
       "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Messier51_sRGB.jpg"
     },
     "planets": [
       {
-        "id": 6,
+        "id": 4,
         "name": "M51-ULS-1b",
         "moons": 0,
         "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
@@ -169,18 +155,11 @@
     "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg",
     "black_hole": {
       "id": 5,
-      "name": "Sombrero Core",
+      "name": "M104 SMBH (Sombrero nucleus)",
       "mass_solar": 1000000000,
       "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/M104_Sombrero_Galaxy.jpg"
     },
-    "planets": [
-      {
-        "id": 7,
-        "name": "Sombrero hypothetical planet",
-        "moons": 0,
-        "image": "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/Kepler-452b_artist_concept.jpg"
-      }
-    ],
+    "planets": [],
     "missions": [
       {
         "id": 3,
