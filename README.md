@@ -1,32 +1,48 @@
-# 🌌 Space Database Relationships (Room + Retrofit Example)
+# 🌌 Space JSON Sample
 
-An example Android project demonstrating **Room database relationships** with a
-space theme. The data is served as a JSON file from a public GitHub repo and
-fetched with **Retrofit**, then persisted with **Room** using one-to-one,
-one-to-many, and many-to-many relationships.
+A **shared sample dataset** — space-themed JSON plus public-domain images — hosted
+on GitHub and served over `raw.githubusercontent.com`. It's a reusable data source
+for **any of my example / sample projects**: Android (Retrofit + Room), Compose,
+iOS, web, or anything else that needs realistic JSON with nested relationships.
 
-The structure mirrors the excellent
-[NicosNicolaou16/Room_Database_Relationships](https://github.com/NicosNicolaou16/Room_Database_Relationships)
-project, re-themed from rockets to galaxies.
-
----
-
-## 📦 What's in this repo
-
-| File | Purpose |
-|------|---------|
-| `galaxies_response.json` | The API response — a top-level array of galaxies |
-| `GalaxyDtos.kt` | Retrofit/Gson DTOs + `toEntity()` mappers |
-| `GalaxyEntities.kt` | Room entities, junction table, and `@Relation` wrappers |
-| `IMAGES_AND_CREDITS.md` | Image download links (all public domain) |
-| `images/` | Downloaded space images (you add these) |
+> This repo is **not tied to one project**. It's a generic, reusable data source.
+> Point any sample project at the raw URL below and consume it however that project
+> needs — keep your DTOs / models / persistence layer in the consuming project, not here.
 
 ---
 
-## 🗂️ Data structure
+## 🔗 How to use it
 
-The response is a **JSON array**, each element a galaxy containing all three
-relationship types:
+**Base URL**
+
+```
+https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/
+```
+
+**Endpoints**
+
+| Resource | URL |
+|----------|-----|
+| Galaxies dataset | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json` |
+| An image | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/<filename>.jpg` |
+
+> ℹ️ Keep this repo **public** so any sample project can fetch it without a token.
+> Use the **raw** URL (`raw.githubusercontent.com/...`), never the `blob` page URL.
+
+---
+
+## 💡 Why this dataset
+
+Each galaxy demonstrates all three common database-relationship types in one place,
+which makes it ideal for teaching/sample projects (Room, Core Data, SQL, ORMs, etc.):
+
+| Field | Type | Relationship |
+|-------|------|--------------|
+| `black_hole` | object | **one-to-one** |
+| `planets` | array | **one-to-many** |
+| `missions` | array | **many-to-many** (same mission `id` appears in multiple galaxies) |
+
+### Shape
 
 ```json
 [
@@ -34,47 +50,36 @@ relationship types:
     "id": 1,
     "name": "Milky Way",
     "type": "Barred Spiral",
-    "image": "…/milkyway.jpg",
-    "black_hole": {              // ← ONE-TO-ONE (nested object)
+    "image": "…/Milky_Way_Galaxy.jpg",
+    "black_hole": {              // ← one-to-one (nested object)
       "id": 1,
       "name": "Sagittarius A*",
       "mass_solar": 4297000,
-      "image": "…/sagittarius_a.jpg"
+      "image": "…/Black_hole_NASA.jpg"
     },
-    "planets": [                 // ← ONE-TO-MANY (array)
-      { "id": 1, "name": "Earth", "moons": 1, "image": "…/earth.jpg" },
-      { "id": 2, "name": "Mars",  "moons": 2, "image": "…/mars.jpg" }
+    "planets": [                 // ← one-to-many (array)
+      { "id": 1, "name": "Earth", "moons": 1, "image": "…/The_Earth_seen_from_Apollo_17.jpg" },
+      { "id": 2, "name": "Mars",  "moons": 2, "image": "…/Mars_Viking.jpg" }
     ],
-    "missions": [                // ← MANY-TO-MANY (array, shared across galaxies)
-      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "…/voyager1.jpg" }
+    "missions": [                // ← many-to-many (shared across galaxies)
+      { "id": 1, "name": "Voyager 1", "agency": "NASA", "launch_year": 1977, "image": "…/Voyager_spacecraft.jpg" }
     ]
   }
 ]
 ```
 
-### Relationship mapping
-
-| Relationship | Space model | Rockets-repo equivalent |
-|--------------|-------------|--------------------------|
-| Root | `Galaxy` | `Rocket` |
-| One-to-one | `Galaxy → BlackHole` | `Rocket → Height/Mass` |
-| One-to-many | `Galaxy → Planets` | `Rocket → PayloadWeights` |
-| Many-to-many | `Galaxy ↔ Missions` | `Rocket ↔ PayloadWeightsManyToMany` |
+The top level is a **JSON array**, so consumers deserialize it as a list
+(e.g. `List<GalaxyDto>`).
 
 ---
 
-## 🚀 Setup
+## 🚀 Consuming from a sample project
 
-1. **Add the images.** Download every file listed in
-   [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md) and place them in `images/`.
-2. **Commit** `galaxies_response.json` and the `images/` folder to your repo.
-3. **Replace** `USERNAME/REPO` in the JSON with your GitHub path
-   (and `main` with your branch name if different).
-4. **Fetch with Retrofit:**
+### Android (Retrofit + Gson)
 
 ```kotlin
-interface ApiService {
-    @GET("USERNAME/REPO/main/galaxies_response.json")
+interface SpaceApiService {
+    @GET("NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json")
     suspend fun getGalaxies(): List<GalaxyDto>
 }
 
@@ -82,19 +87,47 @@ val retrofit = Retrofit.Builder()
     .baseUrl("https://raw.githubusercontent.com/")
     .addConverterFactory(GsonConverterFactory.create())
     .build()
+
+val galaxies = retrofit.create(SpaceApiService::class.java).getGalaxies()
 ```
 
-> **Private repos need a token** (and embedding one in an app is insecure).
-> For an example project, keep the repo **public** — raw files are then keyless.
+### JavaScript / fetch
+
+```js
+const res = await fetch(
+  "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json"
+);
+const galaxies = await res.json();
+```
+
+### cURL
+
+```bash
+curl https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json
+```
+
+> ⏱️ `raw.githubusercontent.com` is CDN-cached (~5 min). During development,
+> append `?v=<timestamp>` to bypass the cache after an edit.
+
+---
+
+## 📂 Repo contents
+
+| Path | Purpose |
+|------|---------|
+| `galaxies_response.json` | The dataset (top-level array of galaxies) |
+| `images/` | Space images referenced by the JSON |
+| `IMAGES_AND_CREDITS.md` | Where each image came from (all public domain) |
+| `README.md` | This file |
+
+No app / DTO / Room code lives here on purpose — each sample project keeps its own.
 
 ---
 
 ## 🖼️ Images & licensing
 
-**All images are public domain (NASA) — no attribution required.**
-Full list with download links: [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
-
-### Image source pages
+**All images are public domain (NASA) — no attribution required**, in any project.
+Full download list + source pages: [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
 
 | Object | Source |
 |--------|--------|
@@ -110,13 +143,13 @@ Full list with download links: [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md
 | Voyager 1 | https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg |
 | James Webb Telescope | https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png |
 | Hubble Telescope | https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg |
-| Generic exoplanet | https://commons.wikimedia.org/wiki/File:Gliese_876_b.jpg |
+| Generic exoplanet | https://commons.wikimedia.org/wiki/File:Kepler-452b_artist_concept.jpg |
 
 ---
 
 ## 📚 Data references
 
-Astronomical facts used in the JSON (provided for provenance):
+Astronomical facts used (for provenance):
 
 - **Sagittarius A\*** mass ≈ 4.297 million M☉ — [Wikipedia](https://en.wikipedia.org/wiki/Sagittarius_A*)
 - **Andromeda** central black hole ≈ 1.1–2.3 × 10⁸ M☉ — [Wikipedia](https://en.wikipedia.org/wiki/Andromeda_Galaxy)
@@ -128,30 +161,28 @@ Astronomical facts used in the JSON (provided for provenance):
 - **James Webb Space Telescope** (NASA/ESA/CSA, 2021) — [NASA](https://science.nasa.gov/mission/webb/)
 - **Hubble Space Telescope** (NASA/ESA, 1990) — [NASA](https://science.nasa.gov/mission/hubble/)
 
-> ⚠️ Planet/star-system names (AX-1, TA-1, SC-1, etc.) and their moon counts are
+> ⚠️ Planet/star-system names (AX-1, TA-1, SC-1, etc.) and moon counts are
 > **fictional placeholders** for demoing relationships. Galaxy, black-hole, and
 > mission facts are real.
 
 ---
 
-## 🛠️ Tech references
-
-- **Room** — https://developer.android.com/training/data-storage/room
-- **Room relationships** — https://developer.android.com/training/data-storage/room/relationships
-- **Retrofit** — https://square.github.io/retrofit/
-- **Gson** — https://github.com/google/gson
-- **Structure inspired by** — https://github.com/NicosNicolaou16/Room_Database_Relationships (Apache License 2.0)
-
----
-
-## 📄 License / attribution
+## 📄 License
 
 - **Images:** Public domain (NASA) — no attribution required.
-- **Data/facts:** Not copyrightable — free to use.
-- **Code structure:** Adapted from
-  [NicosNicolaou16/Room_Database_Relationships](https://github.com/NicosNicolaou16/Room_Database_Relationships),
-  licensed under the **Apache License 2.0**. If you reuse the code, keep this notice.
+- **Data / facts:** Not copyrightable — free to use.
+- Fetch and use this dataset freely in any of your example / sample projects.
 
 ---
 
-*Built as a learning/example project for Android Room database relationships.* 🚀
+## ℹ️ About this data
+
+This dataset was **generated with Claude (Anthropic)** for use in example / sample
+projects. It exists because the public API I was originally using for these samples
+is currently **down / unavailable**, so this self-hosted JSON serves as a stable,
+reliable stand-in. The astronomical facts are real (sourced as noted above); the
+structure and placeholder entries were assembled for demonstration purposes.
+
+---
+
+*A reusable space dataset for example / sample projects.* 🚀
