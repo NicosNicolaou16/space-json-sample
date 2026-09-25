@@ -192,5 +192,12 @@ reliable stand-in. The astronomical facts are real (sourced as noted above); the
 structure and placeholder entries were assembled for demonstration purposes.
 
 ---
+ 
+## 🛠️ Accuracy & known issues
+ 
+**Found a wrong reference or fact?** Please report it via a GitHub issue or PR on
+this repo — corrections are welcome and keep the sample trustworthy.
+ 
+---
 
 *A reusable space dataset for example / sample projects.* 🚀
