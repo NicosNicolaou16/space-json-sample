@@ -1,0 +1,49 @@
+name: Check image links
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every image in the JSON must exist and be credited
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from urllib.parse import unquote
+
+          BASE = "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/"
+          errors, used = [], set()
+
+          def walk(node):
+              if isinstance(node, dict):
+                  for key, value in node.items():
+                      if key == "image":
+                          if not value.startswith(BASE):
+                              errors.append(f"Wrong base URL: {value}")
+                          else:
+                              used.add(unquote(value[len(BASE):]))
+                      else:
+                          walk(value)
+              elif isinstance(node, list):
+                  for item in node:
+                      walk(item)
+
+          walk(json.load(open("galaxies_response.json", encoding="utf-8")))
+          credits = open("IMAGES_AND_CREDITS.md", encoding="utf-8").read()
+          for path in sorted(used):
+              if not os.path.isfile(path):
+                  errors.append(f"Missing file: {path}")
+              if f"`{os.path.basename(path)}`" not in credits:
+                  errors.append(f"No credit for: {path}")
+          print(f"Checked {len(used)} images")
+          for e in errors:
+              print("ERROR:", e)
+          sys.exit(1 if errors else 0)
+          PY
