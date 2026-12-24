@@ -1,49 +1,49 @@
 # 🌌 Space JSON Sample
-
-A **shared sample dataset** — space-themed JSON plus public-domain images — hosted
+ 
+A **shared sample dataset** — space-themed JSON plus freely licensed images — hosted
 on GitHub and served over `raw.githubusercontent.com`. It's a reusable data source
 for **any of my example / sample projects**: Android (Retrofit + Room), Compose,
 iOS, web, or anything else that needs realistic JSON with nested relationships.
-
+ 
 > This repo is **not tied to one project**. It's a generic, reusable data source.
 > Point any sample project at the raw URL below and consume it however that project
 > needs — keep your DTOs / models / persistence layer in the consuming project, not here.
-
+ 
 ---
-
+ 
 ## 🔗 How to use it
-
+ 
 **Base URL**
-
+ 
 ```
-https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/
+https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/
 ```
-
+ 
 **Endpoints**
-
+ 
 | Resource | URL |
 |----------|-----|
-| Galaxies dataset | `https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json` |
-| An image | `https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/images/<filename>.jpg` |
-
+| Galaxies dataset | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json` |
+| An image | `https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/images/<filename>.jpg` |
+ 
 > ℹ️ Keep this repo **public** so any sample project can fetch it without a token.
 > Use the **raw** URL (`raw.githubusercontent.com/...`), never the `blob` page URL.
-
+ 
 ---
-
+ 
 ## 💡 Why this dataset
-
+ 
 Each galaxy demonstrates all three common database-relationship types in one place,
 which makes it ideal for teaching/sample projects (Room, Core Data, SQL, ORMs, etc.):
-
+ 
 | Field | Type | Relationship |
 |-------|------|--------------|
 | `black_hole` | object | **one-to-one** |
 | `planets` | array | **one-to-many** |
 | `missions` | array | **many-to-many** (same mission `id` appears in multiple galaxies) |
-
+ 
 ### Shape
-
+ 
 ```json
 [
   {
@@ -67,130 +67,128 @@ which makes it ideal for teaching/sample projects (Room, Core Data, SQL, ORMs, e
   }
 ]
 ```
-
+ 
 The top level is a **JSON array**, so consumers deserialize it as a list
 (e.g. `List<GalaxyDto>`).
-
+ 
 ---
-
+ 
 ## 🚀 Consuming from a sample project
-
+ 
 ### Android (Retrofit + Gson)
-
+ 
 ```kotlin
 interface SpaceApiService {
-    @GET("NicosNicolaou16/space-json-sample/main/galaxies_response.json")
+    @GET("NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json")
     suspend fun getGalaxies(): List<GalaxyDto>
 }
-
+ 
 val retrofit = Retrofit.Builder()
     .baseUrl("https://raw.githubusercontent.com/")
     .addConverterFactory(GsonConverterFactory.create())
     .build()
-
+ 
 val galaxies = retrofit.create(SpaceApiService::class.java).getGalaxies()
 ```
-
+ 
 ### JavaScript / fetch
-
+ 
 ```js
 const res = await fetch(
-  "https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json"
+  "https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json"
 );
 const galaxies = await res.json();
 ```
-
+ 
 ### cURL
-
+ 
 ```bash
-curl https://raw.githubusercontent.com/NicosNicolaou16/space-json-sample/main/galaxies_response.json
+curl https://raw.githubusercontent.com/NicosNicolaou16/Space_JSON_Sample/main/galaxies_response.json
 ```
-
+ 
 > ⏱️ `raw.githubusercontent.com` is CDN-cached (~5 min). During development,
 > append `?v=<timestamp>` to bypass the cache after an edit.
-
+ 
 ---
-
+ 
 ## 📂 Repo contents
-
+ 
 | Path | Purpose |
 |------|---------|
 | `galaxies_response.json` | The dataset (top-level array of galaxies) |
 | `images/` | Space images referenced by the JSON |
-| `IMAGES_AND_CREDITS.md` | Where each image came from (all public domain) |
+| `IMAGES_AND_CREDITS.md` | Image credits, licenses and data references |
 | `README.md` | This file |
-
+ 
 No app / DTO / Room code lives here on purpose — each sample project keeps its own.
-
+ 
 ---
-
+ 
 ## 🖼️ Images & licensing
-
-**All images are public domain (NASA) — no attribution required**, in any project.
-Full download list + source pages: [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
-
-| Object | Source |
-|--------|--------|
-| Milky Way | https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy.jpg |
-| Black hole (Sgr A*) | https://commons.wikimedia.org/wiki/File:Black_hole_(NASA).jpg |
-| Andromeda | https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg |
-| Triangulum | https://commons.wikimedia.org/wiki/File:M33.jpg |
-| Whirlpool (M51) | https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg |
-| Sombrero (M104) | https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg |
-| Earth | https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg |
-| Mars | https://commons.wikimedia.org/wiki/File:Mars_Viking_11d128.png |
-| Exoplanet (Proxima b) | https://commons.wikimedia.org/wiki/File:Upsilon_Andromedae_b.jpg |
-| Voyager 1 | https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg |
-| James Webb Telescope | https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png |
-| Hubble Telescope | https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg |
-| Generic exoplanet | https://commons.wikimedia.org/wiki/File:Kepler-452b_artist_concept.jpg |
-
+ 
+Most images are public domain, but **not all**: the Andromeda photo is CC BY 2.0, and the two
+Hubble images must credit NASA/ESA. Keep these credits if you reuse the images.
+ 
+| File in `images/` | Shows | Author / credit | License | Source |
+|---|---|---|---|---|
+| `Milky_Way_Galaxy.jpg` | Milky Way (artist's conception) | Nick Risinger, adapted from NASA images | Public domain (released by author) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy.jpg) |
+| `Black_hole_NASA.jpg` | Generic black hole (artist's conception), used for Sagittarius A* | NASA/D. Berry | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Black_hole_(NASA).jpg) |
+| `Andromeda_Galaxy.jpg` | Andromeda Galaxy (M31) | Adam Evans | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) - **credit required** | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg) |
+| `M33.jpg` | Triangulum Galaxy (M33), ultraviolet | NASA/JPL-Caltech | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M33.jpg) |
+| `Messier51_sRGB.jpg` | Whirlpool Galaxy (M51) | NASA and ESA (Hubble) | Public domain, on condition that NASA/ESA is credited | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg) |
+| `M104_Sombrero_Galaxy.jpg` | Sombrero Galaxy (M104) | NASA/ESA and The Hubble Heritage Team (STScI/AURA) | Public domain, on condition that NASA/ESA is credited | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg) |
+| `The_Earth_seen_from_Apollo_17.jpg` | Earth | NASA/Apollo 17 crew | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg) |
+| `Mars_Viking.jpg` | Surface of Mars (Viking 1 lander) | Roel van der Hoorn, from NASA Viking images | Public domain (released by author) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mars_Viking_11d128.png) |
+| `Upsilon_Andromedae_b.jpg` | Upsilon Andromedae b (artist's concept), stand-in for Proxima Centauri b | NASA/JPL-Caltech | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Upsilon_Andromedae_b.jpg) |
+| `Kepler-452b_artist_concept.jpg` | Kepler-452b (artist's concept), stand-in for M51-ULS-1b | NASA Ames/JPL-Caltech/T. Pyle | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kepler-452b_artist_concept.jpg) |
+| `Voyager_spacecraft.jpg` | Voyager (artist's concept) | NASA/JPL | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg) |
+| `JWST_spacecraft_model.jpg` | James Webb Space Telescope (model) | NASA | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png) |
+| `HST_SM4.jpg` | Hubble Space Telescope | NASA/Crew of STS-125 | Public domain (NASA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg) |
+ 
+- The Andromeda photo is **not** public domain: anyone reusing it must credit Adam Evans and link the CC BY 2.0 license.
+- Changes: files were renamed, and the Mars and JWST images were converted from PNG to JPG.
+- The planet images for Proxima Centauri b and M51-ULS-1b are artist's concepts of **other** planets. No real photo of either exists.
+- NASA, ESA and the other credited authors do not endorse this project.
+ 
 ---
-
+ 
 ## 📚 Data references
-
-Astronomical facts used (for provenance):
-
-- **Sagittarius A\*** mass ≈ 4.297 million M☉ — [Wikipedia](https://en.wikipedia.org/wiki/Sagittarius_A*)
-- **Andromeda** central black hole ≈ 1.1–2.3 × 10⁸ M☉ — [Wikipedia](https://en.wikipedia.org/wiki/Andromeda_Galaxy)
-- **Sombrero (M104)** SMBH ≈ 1 billion M☉ — [ESA/Hubble](https://esahubble.org/images/heic2506a/)
-- **Milky Way** — [Wikipedia](https://en.wikipedia.org/wiki/Milky_Way)
-- **Triangulum (M33)** — [Wikipedia](https://en.wikipedia.org/wiki/Triangulum_Galaxy)
-- **Whirlpool (M51)** — [Wikipedia](https://en.wikipedia.org/wiki/Whirlpool_Galaxy)
-- **Voyager 1** (NASA, 1977) — [NASA](https://www.nasa.gov/mission/voyager-1/)
-- **James Webb Space Telescope** (NASA/ESA/CSA, 2021) — [NASA](https://science.nasa.gov/mission/webb/)
-- **Hubble Space Telescope** (NASA/ESA, 1990) — [NASA](https://science.nasa.gov/mission/hubble/)
-
-> ✅ **All data is real.** Planets are only listed where real planets are known:
-> the Milky Way has Earth, Mars, and the nearby exoplanet Proxima Centauri b, and
-> the Whirlpool has **M51-ULS-1b**, the first planet candidate ever detected outside
-> the Milky Way. Andromeda, Triangulum, and Sombrero have **no confirmed planets**,
-> so their `planets` arrays are intentionally empty (a valid "zero-related-rows"
-> case). Black holes are real named objects — Sagittarius A\* (Milky Way), the
-> Andromeda P2 nucleus, **M33 X-7** (a stellar-mass black hole in Triangulum; M33
-> has no confirmed supermassive black hole), the M51 nucleus, and the ~1-billion-M☉
-> M104 (Sombrero) nucleus. Mission↔galaxy links are realistic too: Voyager 1 is
-> listed only for the Milky Way (a Solar System / interstellar probe), while Hubble
-> and JWST are linked to galaxies they have actually imaged.
-
+ 
+- **Sagittarius A\*** (about 4.297 million solar masses): [Wikipedia](https://en.wikipedia.org/wiki/Sagittarius_A*)
+- **Andromeda** central black hole (estimates about 1.1-2.3 x 10^8 solar masses; 1.4 x 10^8 used): [Wikipedia](https://en.wikipedia.org/wiki/Andromeda_Galaxy)
+- **M33 X-7** (about 15.65 solar masses, rounded to 16): [Wikipedia](https://en.wikipedia.org/wiki/M33_X-7)
+- **Whirlpool (M51)** central black hole (about 1 million solar masses): [StarDate Black Hole Encyclopedia](https://blackholes.stardate.org/objects/factsheet-M51.html)
+- **Sombrero (M104)** central black hole (about 1 billion solar masses): [McQuinn et al. 2016](https://arxiv.org/abs/1610.03857)
+- **M51-ULS-1b** (planet candidate, unconfirmed): [Di Stefano et al. 2020](https://arxiv.org/abs/2009.08987)
+- **Voyager 1** (NASA, 1977): [NASA](https://www.nasa.gov/mission/voyager-1/)
+- **Hubble** (NASA/ESA, 1990): [NASA](https://science.nasa.gov/mission/hubble/)
+- **James Webb** (NASA/ESA/CSA, 2021): [NASA](https://science.nasa.gov/mission/webb/)
+- **Webb observations**: [Andromeda](https://arxiv.org/abs/2309.01707), [Triangulum](https://www.esa.int/ESA_Multimedia/Images/2024/03/Webb_s_views_of_NGC_604), [Whirlpool](https://www.esa.int/ESA_Multimedia/Images/2023/08/Webb_captures_a_cosmic_Whirlpool), [Sombrero](https://science.nasa.gov/missions/webb/hats-off-to-nasas-webb-sombrero-galaxy-dazzles-in-new-image/)
+ 
+> **Notes on the data.** Values are rounded estimates for sample use, not for research.
+> `moons: 0` for Proxima Centauri b and M51-ULS-1b means **none known**. M51-ULS-1b is an
+> unconfirmed candidate. M33 X-7 is a stellar-mass black hole, not a central one, because
+> Triangulum has no confirmed supermassive black hole. Black-hole names for Andromeda,
+> Whirlpool and Sombrero are descriptive labels, not official names. The Sombrero's galaxy
+> type is debated (spiral or elliptical). An empty `planets` array means no known planets.
+ 
 ---
-
+ 
 ## 📄 License
-
-- **Images:** Public domain (NASA) — no attribution required.
-- **Data / facts:** Not copyrightable — free to use.
-- Fetch and use this dataset freely in any of your example / sample projects.
-
+ 
+- **Images:** each has its own license and credit, listed in [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
+- **JSON data:** facts gathered from the sources above, free to use in example / sample projects.
+ 
 ---
-
+ 
 ## ℹ️ About this data
-
+ 
 This dataset was **generated with Claude (Anthropic)** for use in example / sample
 projects. It exists because the public API I was originally using for these samples
 is currently **down / unavailable**, so this self-hosted JSON serves as a stable,
-reliable stand-in. The astronomical facts are real (sourced as noted above); the
-structure and placeholder entries were assembled for demonstration purposes.
-
+reliable stand-in. The astronomical facts come from the sources
+listed above; the structure was assembled for demonstration purposes.
+ 
 ---
  
 ## 🛠️ Accuracy & known issues
@@ -199,5 +197,6 @@ structure and placeholder entries were assembled for demonstration purposes.
 this repo — corrections are welcome and keep the sample trustworthy.
  
 ---
-
+ 
 *A reusable space dataset for example / sample projects.* 🚀
+ 
