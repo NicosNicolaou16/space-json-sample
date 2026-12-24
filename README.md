@@ -175,9 +175,12 @@ Hubble images must credit NASA/ESA. Keep these credits if you reuse the images.
 ---
  
 ## 📄 License
- 
-- **Images:** each has its own license and credit, listed in [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
-- **JSON data:** facts gathered from the sources above, free to use in example / sample projects.
+
+Copyright 2026 Nicos Nicolaou
+
+- **JSON data, documentation and workflow:** [Apache License 2.0](./LICENSE).
+- **Images (`images/`):** **not** covered by the Apache License. Each image keeps its own
+  license and credit, listed in [`IMAGES_AND_CREDITS.md`](./IMAGES_AND_CREDITS.md).
  
 ---
  
